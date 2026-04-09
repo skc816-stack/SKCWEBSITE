@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S KUSHWAHA & COMPANY | Chartered Accountants</title>
+    <style>
+        :root {
+            --navy: #1e3a8a;
+            --slate: #f8fafc;
+            --accent: #3b82f6;
+            --gold: #fbbf24;
+            --white: #ffffff;
+            --text: #1e293b;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+        body { background-color: var(--slate); color: var(--text); line-height: 1.6; }
+
+        /* Navigation */
+        nav { background: var(--navy); color: white; padding: 1.2rem 5%; text-align: center; border-bottom: 3px solid var(--accent); }
+        .logo-main { font-weight: 800; font-size: 1.8rem; letter-spacing: 1px; line-height: 1.2; }
+        .logo-sub { font-size: 1rem; font-weight: 400; color: var(--gold); letter-spacing: 4px; text-transform: uppercase; }
+        
+        /* Compliance Ticker */
+        .ticker-wrap { background: #e2e8f0; padding: 10px 0; overflow: hidden; border-bottom: 1px solid #cbd5e1; }
+        .ticker { display: flex; white-space: nowrap; animation: marquee 35s linear infinite; }
+        .ticker-item { margin-right: 60px; font-weight: 600; color: var(--navy); font-size: 0.85rem; }
+        @keyframes marquee { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1454165833767-02755157f8fe?auto=format&fit=crop&q=80'); background-size: cover; background-position: center; color: white; padding: 80px 5%; text-align: center; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 20px; color: var(--white); }
+        .hero p { font-size: 1.1rem; max-width: 900px; margin: 0 auto 30px; color: #cbd5e1; }
+
+        /* Firm Statistics */
+        .stats-grid { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 40px; }
+        .stat-item { background: rgba(255,255,255,0.1); padding: 20px; border-radius: 8px; min-width: 180px; border: 1px solid rgba(255,255,255,0.2); }
+        .stat-item h4 { font-size: 2rem; color: var(--gold); }
+
+        /* General Container */
+        .container { max-width: 1200px; margin: auto; padding: 60px 20px; }
+        h2 { text-align: center; color: var(--navy); margin-bottom: 40px; font-size: 2rem; position: relative; }
+        h2::after { content: ''; width: 50px; height: 3px; background: var(--accent); display: block; margin: 10px auto; }
+
+        /* Partners Section */
+        .partner-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; }
+        .partner-card { background: white; padding: 35px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 6px solid var(--navy); }
+        .partner-card h3 { color: var(--navy); margin-bottom: 5px; }
+        .partner-card .creds { color: var(--accent); font-weight: 700; font-size: 0.9rem; margin-bottom: 15px; display: block; }
+        .tag { display: inline-block; background: #f1f5f9; color: #475569; padding: 3px 10px; border-radius: 4px; font-size: 0.75rem; margin: 3px; border: 1px solid #e2e8f0; }
+
+        /* Our Professional Views */
+        .views-section { background: var(--navy); color: white; border-radius: 15px; padding: 45px; margin-bottom: 60px; }
+        .views-content blockquote { font-style: italic; font-size: 1.1rem; border-left: 4px solid var(--gold); padding-left: 20px; margin: 20px 0; color: #e2e8f0; }
+
+        /* Services Grid */
+        .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .service-card { background: white; padding: 30px; border-radius: 8px; text-align: center; transition: 0.3s; border: 1px solid #e2e8f0; }
+        .service-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .service-card h4 { color: var(--navy); margin-bottom: 10px; }
+
+        /* AI Tools */
+        .tool-box { background: #f8fafc; border: 2px dashed #cbd5e1; border-radius: 12px; padding: 30px; margin-top: 40px; }
+        .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 20px; }
+        .tool-card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .btn { display: inline-block; padding: 10px 20px; background: var(--navy); color: white; text-decoration: none; border-radius: 4px; margin-top: 15px; font-size: 0.9rem; }
+        .btn-gold { background: var(--gold); color: black; font-weight: 600; }
+
+        /* Footer */
+        footer { background: #0f172a; color: white; padding: 60px 5% 20px; text-align: center; }
+        .contact-info { margin-bottom: 30px; line-height: 2; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .partner-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-main">S KUSHWAHA & COMPANY</div>
+        <div class="logo-sub">Chartered Accountants</div>
+    </nav>
+
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-item">● Income Tax (Non-Audit) Due Date: 31st July 2026</div>
+            <div class="ticker-item">● GST Monthly Return (GSTR-3B): 20th of every month</div>
+            <div class="ticker-item">● Tax Audit Filing Deadline: 30th September 2026</div>
+            <div class="ticker-item">● ROC Annual Filing (AOC-4): Within 30 days of AGM</div>
+            <div class="ticker-item">● TDS Deposit: 7th of every following month</div>
+        </div>
+    </div>
+
+    <section class="hero">
+        <h1>Commitment to Integrity & Excellence</h1>
+        <p>A premier Partnership Firm based in Kolkata, specializing in Statutory Audits, Income Tax Litigation, ROC Compliance, and Tech-Integrated Financial Consulting.</p>
+        
+        <div class="stats-grid">
+            <div class="stat-item"><h4>2009</h4><p>Established</p></div>
+            <div class="stat-item"><h4>15+</h4><p>Staff Strength</p></div>
+            <div class="stat-item"><h4>Kolkata</h4><p>Head Office</p></div>
+        </div>
+    </section>
+
+    <div class="container">
+        
+        <section class="views-section">
+            <h2>Our Professional Views</h2>
+            <div class="views-content">
+                <blockquote>
+                    "Leadership in the financial sector is not about authority, but about guidance, accountability, and continuous learning. We believe in an inclusive professional environment where legal interpretation is blended with judicial precedents to provide the highest level of accuracy for our clients."
+                </blockquote>
+                <p>— CA Santosh Kumar Kushwaha, Founding Partner</p>
+            </div>
+        </section>
+
+        <h2>Our Partners</h2>
+        <div class="partner-grid">
+            <div class="partner-card">
+                <h3>CA SANTOSH KUMAR KUSHWAHA</h3>
+                <span class="creds">FCA, FAFD, AI Level-I (ICAI)</span>
+                <p>Founding partner with extensive experience in Bank Statutory Audits (Bank of Baroda, Indian Bank) and Income Tax Litigation.</p>
+                <div style="margin-top:15px;">
+                    <span class="tag">Peer Reviewer (Qualified)</span>
+                    <span class="tag">Independent Director (IICA)</span>
+                    <span class="tag">GST (ICAI)</span>
+                </div>
+            </div>
+            <div class="partner-card">
+                <h3>CA SOMKANT KUSHWAHA</h3>
+                <span class="creds">Partner</span>
+                <p>Contributing to the firm's core audit and compliance practice, ensuring technical accuracy and client satisfaction across diverse sectors.</p>
+                <div style="margin-top:15px;">
+                    <span class="tag">Audit & Assurance</span>
+                    <span class="tag">Compliance Specialist</span>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="margin-top:80px;">Core Specializations</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h4>Statutory Audit</h4>
+                <p>Company & Trust Audits with strict adherence to ICAI standards.</p>
+            </div>
+            <div class="service-card">
+                <h4>Bank Audits</h4>
+                <p>Statutory, Revenue, Stock, and Concurrent audits for Nationalized Banks.</p>
+            </div>
+            <div class="service-card">
+                <h4>GST Compliance</h4>
+                <p>Consultancy, Filings, and Departmental representation.</p>
+            </div>
+            <div class="service-card">
+                <h4>Income Tax</h4>
+                <p>Litigation, Scrutiny assessments, and Tax Planning.</p>
+            </div>
+            <div class="service-card">
+                <h4>ROC Compliance</h4>
+                <p>Company Law procedures, Filings, and Corporate Secretarial work.</p>
+            </div>
+            <div class="service-card">
+                <h4>AI Consulting</h4>
+                <p>Tech-integrated financial solutions for the modern era.</p>
+            </div>
+        </div>
+
+        <div class="tool-box">
+            <h3 style="color:var(--navy)">AI Professional Tools (Internal)</h3>
+            <p>Proprietary tools developed to enhance professional efficiency.</p>
+            <div class="tool-grid">
+                <div class="tool-card">
+                    <h4>Tax Litigator AI</h4>
+                    <p>AI-driven case law search and summary tool for practitioners.</p>
+                    <a href="#" class="btn">Launch Portal</a>
+                </div>
+                <div class="tool-card">
+                    <h4>Bank Audit Automation</h4>
+                    <p>Excel-AI hybrid tool for automating concurrent audit tasks.</p>
+                    <a href="mailto:skc816@gmail.com" class="btn btn-gold">Purchase License</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="contact-info">
+            <p><strong>S KUSHWAHA & COMPANY, Chartered Accountants</strong></p>
+            <p>16A/1, British India Street, Kolkata-700069</p>
+            <p>Mobile: +91 9903168690 | Email: skc816@gmail.com</p>
+            <a href="https://www.linkedin.com/in/ca-santosh-kumar-kushwaha-3ab800216" style="color:var(--accent); text-decoration: none; font-weight: bold;">Connect on LinkedIn</a>
+        </div>
+        <p style="font-size: 0.8rem; color: #64748b; border-top: 1px solid #1e293b; padding-top: 20px;">
+            &copy; 2026 S KUSHWAHA & COMPANY. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
